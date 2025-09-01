@@ -1,0 +1,14 @@
+# Node modules (dependências)
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Diretórios de build (caso existam)
+dist/
+build/
+Thumbs.db
+.puppeteer/
+
